@@ -51,8 +51,9 @@ export const projects: Project[] = [
     description:
       "A free review app that helps Filipino board exam takers prepare, with short daily lessons planned back from their exam date. It covers the teacher, nurse, and psychometrician exams, with more on the way.",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.passible.app",
+    appStoreUrl: "https://apps.apple.com/us/app/passible/id6817858880",
     schemaType: "WebApplication",
-    tags: ["EdTech", "Web App", "Android App", "Exam Review"],
+    tags: ["EdTech", "Web App", "iOS App", "Android App", "Exam Review"],
     accent: "#2A6A5E",
     glow: "169 45 60",
   },
