@@ -58,6 +58,18 @@ export const projects: Project[] = [
     glow: "169 45 60",
   },
   {
+    name: "ToolboxEd",
+    url: "https://toolboxed.app",
+    image: "/projects/toolboxed.png",
+    logo: "/projects/toolboxed-logo.png",
+    description:
+      "A free teaching toolbox for DepEd K-12 teachers — ready-made weekly lesson packs from Kindergarten to Grade 12, each with objectives, activities, assessments, and assignments.",
+    schemaType: "WebApplication",
+    tags: ["EdTech", "Web App", "Teachers", "Lesson Packs"],
+    accent: "#FFD230",
+    glow: "47 100 65",
+  },
+  {
     name: "Eduble Store",
     url: "https://store.eduble.ph",
     image: "/projects/store-eduble.png",
