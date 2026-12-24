@@ -10,6 +10,8 @@ export type Project = {
   appStoreUrl?: string;
   /** schema.org type used in the JSON-LD. Defaults to Organization. */
   schemaType?: "Organization" | "OnlineStore" | "WebApplication";
+  /** Shown as a card but left out of the JSON-LD, for private sites that are themselves noindex. */
+  unlisted?: boolean;
   tags: string[];
   accent: string;
   /** Border glow color as "h s l", e.g. "43 74 70". */
@@ -90,5 +92,16 @@ export const projects: Project[] = [
     tags: ["Agency", "Websites", "Web Apps"],
     accent: "#2BA3B8",
     glow: "189 65 65",
+  },
+  {
+    name: "Jizza & Alexis",
+    url: "https://jizza-alexis-wedding-invitation.vercel.app",
+    image: "/projects/wedding-invitation.jpg",
+    description:
+      "An interactive wedding invitation that opens from a wax-sealed envelope — with a live countdown, the couple's story, a day-of timeline, and online RSVP.",
+    unlisted: true,
+    tags: ["Wedding", "Website", "RSVP"],
+    accent: "#9DB2DC",
+    glow: "220 47 74",
   },
 ];

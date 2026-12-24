@@ -64,7 +64,7 @@ export function buildJsonLd() {
         })),
         sameAs: site.sameAs,
       },
-      ...projects.map((p) => {
+      ...projects.filter((p) => !p.unlisted).map((p) => {
         if (p.schemaType === "WebApplication") {
           const storeUrls = [p.playStoreUrl, p.appStoreUrl].filter(Boolean);
           return {
